@@ -1,6 +1,5 @@
 ---
-trigger: model_decision
-name: PreExecutionAnalysis
+name: 前置反问环节
 description: 所有契约驱动AI开发相关Skill在开展实质性工作前，必须主动完成资料研读、任务分析及不确定性识别，针对需要开发者决策的事项发起反问，通过多轮沟通消除关键歧义，并在开发者明确确认执行后方可开展工作。
 ---
 
