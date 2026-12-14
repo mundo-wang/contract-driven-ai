@@ -252,8 +252,8 @@ Agent Skill 是一份结构化的 AI 行为规范，定义了 AI 在特定任务
 
 | 文件 | 说明 |
 |------|------|
-| [01-Clarify-前置反问规范](全局Skill与编程规范/全局Skill/01-Clarify-前置反问规范.md) | 在 Agent 开展实质性工作前，通过多轮反问澄清用户意图、任务边界及交付标准 |
-| [02-ChangeGuard-变更管理规范](全局Skill与编程规范/全局Skill/02-ChangeGuard-变更管理规范.md) | 规范文件变更的完整流程，包括工作区基线记录、结构化变更报告及 Git 提交授权 |
+| [01-Clarify-前置反问规范](全局Skill与编程规范/全局Skill/Clarify.md) | 在 Agent 开展实质性工作前，通过多轮反问澄清用户意图、任务边界及交付标准 |
+| [02-ChangeGuard-变更管理规范](全局Skill与编程规范/全局Skill/ChangeGuard.md) | 规范文件变更的完整流程，包括工作区基线记录、结构化变更报告及 Git 提交授权 |
 
 ### 编程规范（个人示例）
 
